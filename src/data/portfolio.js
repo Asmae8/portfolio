@@ -21,15 +21,15 @@ export const portfolio = {
   },
   education: [
     {
-      period: '2022 — Présent',
+      period: '2023 — Présent',
       school: 'École Marocaine des Sciences de l’Ingénieur (EMSI)',
       degree:
         '5e année du cycle ingénieur en Génie Informatique et Réseaux, parcours Développement digital et systèmes d’information',
     },
     {
-      period: '2021 — 2022',
+      period: '2022 — 2023',
       school: 'Manara Privée',
-      degree: 'Baccalauréat',
+      degree: 'Baccalauréat : Science physique',
     },
   ],
   skills: [
