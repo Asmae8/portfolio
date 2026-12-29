@@ -45,6 +45,17 @@ export const portfolio = {
       category: 'Bases de données',
       items: ['SQL / NoSQL : MySQL, MongoDB et Neo4j'],
     },
+        {
+      category: 'Data & Business Intelligence',
+      items: [
+        'Microsoft Fabric (Lakehouse, OneLake)',
+        'Power BI',
+        'PySpark / Python',
+        'DAX',
+        'ETL & Architecture Médaillon',
+
+      ],
+    },
     {
       category: 'Outils & méthodes',
       items: [
@@ -99,6 +110,21 @@ export const portfolio = {
       technologies: ['Spring Boot'],
       image: 'gestion-caritative.jpeg',
       theme: 'light',
+    },
+        {
+      number: '04',
+      title: 'Business Intelligence Multi-domaines',
+      subtitle: 'Microsoft Fabric & Power BI',
+      description:
+        'Solution décisionnelle complète centralisant 4 sources hétérogènes (ERP, RH, Production IIoT, Prévisions) en architecture médaillon pour piloter 5 domaines métiers.',
+      features: [
+        'Pipeline ETL avec PySpark (couches Bronze, Silver, Gold)',
+        'Modélisation en schéma en étoile et mesures DAX avancées (TRS, couverture stock, prévisions)',
+        '5 tableaux de bord interactifs avec filtres dynamiques, comparaisons aux objectifs et alertes visuelles',
+      ],
+      technologies: ['Microsoft Fabric', 'PySpark', 'Power BI', 'DAX', 'Delta Lake'],
+      image: 'dashboard-production.jpeg',
+      theme: 'dark',
     },
   ],
   experience: [
