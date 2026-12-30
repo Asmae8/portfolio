@@ -65,6 +65,24 @@ export const portfolio = {
         'Docker (notions)',
       ],
     },
+    {
+  category: 'Développement assisté par l’IA',
+  items: [
+    'Génération de code',
+    'Débogage',
+    'Prompt Engineering',
+  ],
+},
+    {
+  category: 'Soft Skills',
+  items: [
+    "Esprit d'équipe",
+    'Communication',
+    'Curiosité intellectuelle',
+    'Apprentissage continu',
+    'Ponctualité',
+  ],
+},
   ],
   projects: [
     {
