@@ -249,7 +249,7 @@ function PortfolioPage() {
           <div className="section-container contact-inner">
             <Reveal className="contact-copy">
               <SectionHeading eyebrow="Échangeons" title="Un stage PFE, dès 2027." light />
-              <p>Disponible pour un stage de fin d’études de six mois à partir de janvier ou février 2027.</p>
+              <p>Disponible pour un stage de fin d’études de six mois à partir de février 2027.</p>
             </Reveal>
             <Reveal className="contact-details">
               <a className="contact-link" href={`mailto:${portfolio.contact.email}`}>
